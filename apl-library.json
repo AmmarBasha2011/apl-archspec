@@ -1,20 +1,20 @@
 {
-  "name": "archspec",
-  "package": "archspec",
-  "version": "1.0.0",
-  "title": "مكتبة archspec — مكتبة archspec للغة APL للغة APL",
-  "description": "مكتبة archspec للغة APL. كلمات عربية للغة APL تلف حزمة archspec.",
-  "entry": "archspec_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "archspec"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "archspec"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-archspec"
+ "name": "archspec",
+ "package": "archspec",
+ "version": "1.0.0",
+ "title": "مكتبة archspec للغة APL",
+ "description": "مكتبة archspec للغة APL. كلمات عربية للغة APL تلف حزمة archspec.",
+ "entry": "archspec_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "archspec"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "archspec"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-archspec"
 }
