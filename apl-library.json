@@ -3,7 +3,7 @@
  "package": "archspec",
  "version": "1.0.0",
  "title": "مكتبة archspec للغة APL",
- "description": "مكتبة archspec للغة APL. كلمات عربية للغة APL تلف حزمة archspec.",
+ "description": "الاستعلام عن معمارية النظام بأسماء عربية: أسماء المعالجات البديلة وشروط مطابقتها.",
  "entry": "archspec_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
